@@ -18,7 +18,9 @@
     "devpod@0.6.15",
     "go-task@3.45.5",
     "gh@2.92.0",
-    "opencode@1.14.35"
+    "opencode@1.14.35",
+    "nodejs@25.9.0",
+    "uv@0.11.10"
   ],
   "shell": {
     "init_hook": [
