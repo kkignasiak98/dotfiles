@@ -1,0 +1,48 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "permission": {
+    "read": "allow",
+    "edit": "allow",
+    "bash": "ask",
+    "webfetch": "allow"
+  },
+
+  // Default model (provider_id/model_id)
+  "model": "openrouter/anthropic/claude-sonnet-4-5",
+
+  // Fast/small model for lightweight tasks
+  "small_model": "openrouter/google/gemini-flash-1.5",
+
+  "enabled_providers": [
+    "openrouter",
+    "opencodego",
+    "github-copilot",
+    "google"
+  ],
+
+  "provider": {
+    "openrouter": {
+      "name": "OpenRouter",
+      "models": {
+        // Default — solid all-rounder for coding
+        "anthropic/claude-sonnet-4-5": {
+          "name": "Claude Sonnet 4.5"
+        },
+        // Fast/cheap — quick edits, title gen, etc.
+        "google/gemini-flash-1.5": {
+          "name": "Gemini Flash 1.5"
+        },
+        // Reasoning — heavier tasks, architecture decisions
+        "anthropic/claude-opus-4-5": {
+          "name": "Claude Opus 4.5 (Reasoning)"
+        },
+        // Optional 4th — e.g. a DeepSeek or o3-mini alternative
+        "deepseek/deepseek-r1": {
+          "name": "DeepSeek R1"
+        }
+      }
+    }
+  }
+
+}
