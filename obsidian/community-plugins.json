@@ -9,5 +9,8 @@
   "code-styler",
   "cmdr",
   "colored-text",
-  "obsidian-tasks-plugin"
+  "obsidian-tasks-plugin",
+  "better-export-pdf",
+  "automatic-table-of-contents",
+  "obsidian-local-rest-api"
 ]
