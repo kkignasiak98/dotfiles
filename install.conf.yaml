@@ -15,6 +15,7 @@
     ~/.config/bat/config : bat/config
     ~/.config/nixpkgs: nixpkgs/config.nix
     ~/.config/yazi: yazi
+    ~/.config/tabiew: tabiew
 
 - shell:
   - command: starship preset no-empty-icons --output ~/.config/starship.toml

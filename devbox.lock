@@ -709,6 +709,70 @@
         }
       }
     },
+    "tabview@1.4.4": {
+      "last_modified": "2026-10-02T22:55:44Z",
+      "resolved": "github:NixOS/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679#tabview",
+      "source": "devbox-search",
+      "version": "1.4.4",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9b0s11kprsb5dnypy020v0yxs8qs47qi-python3.14-tabview-1.4.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/253pwd32x9lprlwg14v9wafh6h4wl60a-python3.14-tabview-1.4.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/9b0s11kprsb5dnypy020v0yxs8qs47qi-python3.14-tabview-1.4.4"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ficlm4lky8rng0mls9clj2y1na7qmpzg-python3.14-tabview-1.4.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/11n2ny48y5ln57z6dnam6pyiifn2ndrv-python3.14-tabview-1.4.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/ficlm4lky8rng0mls9clj2y1na7qmpzg-python3.14-tabview-1.4.4"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/rw23zmqbyiqcrz1fa4yn78i5aln6fvar-python3.13-tabview-1.4.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/wwnivm5cxlg50jwrl5mgb9xr13s325hv-python3.13-tabview-1.4.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/rw23zmqbyiqcrz1fa4yn78i5aln6fvar-python3.13-tabview-1.4.4"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/sz6iaszgg3d0j7djinbfr5hvxsipw4gg-python3.14-tabview-1.4.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/f7vkwbnp86l60ydyigjj3jzz8bzc2xq9-python3.14-tabview-1.4.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/sz6iaszgg3d0j7djinbfr5hvxsipw4gg-python3.14-tabview-1.4.4"
+        }
+      }
+    },
     "yazi@25.5.31": {
       "last_modified": "2025-10-27T19:50:41Z",
       "resolved": "github:NixOS/nixpkgs/1666250dbe4141e4ca8aaf89b40a3a51c2e36144#yazi",
